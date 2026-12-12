@@ -76,7 +76,10 @@ Verglichen werden ausgewählte Rechnungszinssätze zwischen 0,5 % und 5 %.
   <img src="img/max_reserve.png" width="600">
 </p>
 
-- **Maximale DR:** Die höchste Deckungsrückstellung über die Vertragslaufzeit sinkt mit steigendem Zinssatz, von 7.164,00 EUR bei 0,5 % auf 6.637,28 EUR bei 5 %. Der Verlauf wirkt nahezu linear, ist es aber nicht streng: Die Steigung beträgt etwa 109 EUR je Prozentpunkt zwischen 0,5 % und 2,5 % und etwa 123 EUR je Prozentpunkt zwischen 2,5 % und 5 % (berechnet aus der Tabelle). Beide Werte entsprechen demnach etwa 0,1 % der Versicherungssumme, grob lässt sich also sagen: **Für jede Erhöhung des Zinssatzes um 1 % sinkt die maximale DR um 0,1 % der Versicherungssumme.**
+- **Maximale DR:** Die höchste Deckungsrückstellung über die Vertragslaufzeit sinkt mit steigendem Zins streng monoton, von 7.164,00 € (0,5 %) auf 6.637,28 € (5 %), aber nicht linear: im Mittel um etwa 109 € je Prozentpunkt zwischen 0,5 % und 2,5 % und um etwa 124 € zwischen 2,5 % und 5 %. Dafür gibt es zwei Gründe:
+
+1. Nichtlinearer Zinseinfluss: Der Zins geht über Potenzen von v = 1/(1+i) ein. Die Rückstellung Vₖ(i) ist die Differenz aus dem Barwert der Leistungen und dem Produkt aus Prämie P(i) und Rentenbarwert, die alle von i abhängen. Eine perfekte Gerade ist daher nicht zu erwarten. Für k = 20 wächst der Rückgang pro 0,5-Prozentpunkt-Schritt von 47 € auf 80 €.
+2. Maximum über mehrere Jahre: Die maximale DR ist die obere Einhüllende der Kurven Vₖ(i). Ab 3 % liegt das Maximum im Jahr 21, nicht mehr im Jahr 20. Die k = 20-Kurve würde von 2,5 % auf 3 % um 65,7 € fallen, das Maximum fällt nur um 57,5 €, weil Jahr 21 bei 3 % um 8,2 € darüber liegt. Das erzeugt den Knick.
 
 <br>
 
