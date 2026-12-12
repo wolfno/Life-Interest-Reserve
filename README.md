@@ -36,7 +36,7 @@ Die Berechnung erfolgt auf Nettobasis nach dem Äquivalenzprinzip. Abschluss- un
 
 ### (1) Ein höherer Rechnungszins führt zu einer niedrigeren Nettoprämie.
 
-Die Nettoprämie sinkt, da zukünftige Versicherungsleistungen weniger stark abgezinst werden. Der Barwert der Leistungen steigt dabei relativ stärker als der Barwert der Prämieneinnahmen. 
+Die Nettoprämie sinkt, da ein höherer Rechnungszins den Barwert der spät anfallenden Leistungen stärker senkt als den der gleichmäßig gezahlten Prämien.
 
 | Rechnungszins | Nettoprämie p.a. |
 |---------------|-----------------:|
